@@ -96,17 +96,17 @@ Frontend → Request → Backend → Response → Frontend
 ---
 ### 💻 5. Conexión directa con desarrollo (CRÍTICO)
 
-Responder:
-
-- ¿Qué pasa cuando haces:
+**¿Qué pasa cuando haces:**
 
 ```
 fetch("http://localhost:3000/api")
 ```
 
-- ¿Qué protocolo se usa?
-- ¿Qué puerto?
-- ¿Qué tipo de comunicación?
+Tu navegador envía una petición HTTP GET al servidor que está corriendo en tu misma máquina (`localhost`) en el puerto `3000`. El servidor la recibe, procesa la ruta `/api` y devuelve una respuesta (generalmente JSON).
+
+- **¿Qué protocolo se usa?** HTTP (al no ser `https://`, la comunicación no está cifrada — aceptable en desarrollo local).
+- **¿Qué puerto?** 3000, explícito en la URL.
+- **¿Qué tipo de comunicación?** Cliente-servidor, basada en TCP, sin estado (cada `fetch` es una petición independiente).
 
 ---
 
