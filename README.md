@@ -69,21 +69,29 @@ Tu aplicación arranca un servidor local y se pone a escuchar en un puerto (ej. 
 ---
 ### 4. HTTP (HyperText Transfer Protocol)
 
-Responder:
+**¿Qué es HTTP?**
+Es el protocolo que define cómo el navegador (o cualquier cliente) y un servidor intercambian información en la web. Funciona sobre TCP.
 
-- ¿Qué es HTTP?
-- ¿Cómo funciona una petición HTTP?
-- ¿Qué significan:
-    - GET
-    - POST
-    - PUT
-    - DELETE
+**¿Cómo funciona una petición HTTP?**
+El cliente abre conexión con el servidor, envía una solicitud con un verbo y una ruta, y el servidor responde con un código de estado y los datos solicitados.
+
+**¿Qué significan los verbos?**
+- **GET** → Pedir/leer datos (ej. cargar una lista de productos)
+- **POST** → Enviar datos nuevos (ej. crear un usuario)
+- **PUT** → Reemplazar un recurso existente por completo (ej. actualizar un perfil)
+- **DELETE** → Eliminar un recurso (ej. borrar un comentario)
 
 👉 Explicar flujo:
 
 ```
 Frontend → Request → Backend → Response → Frontend
 ```
+
+1. El **frontend** construye una petición HTTP (verbo + URL + headers + body opcional).
+2. La **request** viaja por la red hasta el servidor.
+3. El **backend** procesa la petición (consulta BD, aplica lógica, etc.).
+4. El servidor devuelve una **response** con un código de estado (200 OK, 404 Not Found…) y los datos.
+5. El **frontend** recibe la respuesta y actualiza la interfaz.
 
 ---
 ### 💻 5. Conexión directa con desarrollo (CRÍTICO)
