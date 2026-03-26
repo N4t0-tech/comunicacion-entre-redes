@@ -165,8 +165,11 @@ Crear analogía:
 
 ## BONUS
 
-Responder:
+**¿Qué es HTTPS?**
+Es HTTP con una capa de cifrado (TLS/SSL). Todo lo que viaja entre cliente y servidor va encriptado, por lo que nadie en la red puede leer ni modificar los datos. Es obligatorio en producción para proteger contraseñas, tokens y datos sensibles.
 
-- ¿Qué es HTTPS?
-- ¿Qué es REST?
-- ¿Qué es un endpoint?
+**¿Qué es REST?**
+Es un estilo de arquitectura para diseñar APIs. Define convenciones sobre cómo usar HTTP: cada recurso tiene su propia URL, se usan los verbos HTTP según la acción (GET para leer, POST para crear, etc.) y las respuestas suelen ser JSON. Una API que sigue estas reglas se llama "RESTful".
+
+**¿Qué es un endpoint?**
+Es una URL específica de una API que expone una funcionalidad concreta. Por ejemplo, `GET /api/users` es el endpoint para obtener la lista de usuarios, y `POST /api/users` es el endpoint para crear uno nuevo.
