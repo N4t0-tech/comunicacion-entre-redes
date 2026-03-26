@@ -132,11 +132,14 @@ Escenario:
 > “Tu frontend no se conecta al backend”
 > 
 
-Responder:
+**¿Puede ser problema de puerto?**
+Sí. El frontend puede estar apuntando a un puerto incorrecto (ej. `fetch("http://localhost:3001/api")` cuando el backend corre en el 3000). Verificar que la URL del `fetch` coincida con el puerto donde escucha el backend.
 
-- ¿Puede ser problema de puerto?
-- ¿Puede ser problema de protocolo?
-- ¿Puede ser problema de red?
+**¿Puede ser problema de protocolo?**
+Sí. Si el backend sirve HTTPS pero el frontend hace peticiones HTTP (o viceversa), la conexión fallará o el navegador la bloqueará. También puede ser un problema de CORS: el servidor no permite peticiones desde el origen del frontend.
+
+**¿Puede ser problema de red?**
+Sí. Si frontend y backend corren en máquinas distintas (o contenedores), puede haber un firewall, una configuración de red o un proxy que bloquee la comunicación. En local, verificar que ambos servicios estén levantados y accesibles.
 
 ---
 
