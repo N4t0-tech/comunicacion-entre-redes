@@ -44,15 +44,17 @@ UDP, porque no espera confirmaciones ni establece conexión previa, lo que reduc
 
 ### 3. Puertos (clave en desarrollo)
 
-Responder:
+**¿Qué es un puerto en una red?**
+Es un número que identifica a qué servicio o aplicación va dirigida la comunicación dentro de un mismo servidor o computadora.
 
-- ¿Qué es un puerto en una red?
-- ¿Por qué una aplicación necesita un puerto?
-- ¿Qué significan estos puertos?
-    - 80
-    - 443
-    - 3000
-    - 5432
+**¿Por qué una aplicación necesita un puerto?**
+Porque varias aplicaciones pueden correr en la misma IP al mismo tiempo; el puerto permite que cada mensaje llegue a la aplicación correcta.
+
+**¿Qué significan estos puertos?**
+- **80** → HTTP estándar (páginas web sin cifrado)
+- **443** → HTTPS (páginas web con cifrado SSL/TLS)
+- **3000** → Convención común para servidores de desarrollo (React, Node, etc.)
+- **5432** → PostgreSQL (base de datos relacional)
 
 👉 Ejemplo developer:
 
@@ -61,6 +63,8 @@ Responder:
 ```
 npm run dev
 ```
+
+Tu aplicación arranca un servidor local y se pone a escuchar en un puerto (ej. 3000). Cualquier petición que llegue a `http://localhost:3000` es recibida por ese proceso.
 
 ---
 ### 4. HTTP (HyperText Transfer Protocol)
