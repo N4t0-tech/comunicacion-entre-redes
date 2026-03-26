@@ -24,12 +24,21 @@ Responder:
 - ¿Cuál es más confiable? ¿por qué?
 - ¿Cuál es más rápido? ¿por qué?
 
+**¿Cuál es la principal diferencia entre TCP y UDP?**
+TCP garantiza que los datos lleguen completos y en orden; UDP los envía sin verificar si llegaron.
+
+**¿Cuál es más confiable?**
+TCP, porque confirma la entrega de cada paquete y reenvía los que se pierden.
+
+**¿Cuál es más rápido?**
+UDP, porque no espera confirmaciones ni establece conexión previa, lo que reduce la latencia.
+
 👉 Completar:
 
 | Protocolo | Característica clave | Uso típico |
 | --- | --- | --- |
-| TCP |  |  |
-| UDP |  |  |
+| TCP | Entrega garantizada y ordenada | Navegación web, correo, transferencia de archivos |
+| UDP | Entrega rápida sin confirmación | Streaming, videollamadas, juegos en línea |
 
 ---
 
