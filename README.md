@@ -149,10 +149,10 @@ Crear analogía:
 
 | Concepto | Analogía |
 | --- | --- |
-| TCP |  |
-| UDP |  |
-| Puerto |  |
-| HTTP |  |
+| TCP | Una llamada telefónica: primero marcas, esperas que atiendan, hablan, y al final se despiden. Cada mensaje llega confirmado. |
+| UDP | Mandar un volante por la calle: lo lanzas y no sabes si alguien lo recogió. Rápido, pero sin garantía. |
+| Puerto | El número de departamento en un edificio: la dirección (IP) te lleva al edificio, el puerto te lleva a la puerta correcta. |
+| HTTP | El idioma acordado entre cliente y servidor: ambos saben que un "GET" es pedir algo y un "200" significa que todo salió bien. |
 
 👉 Ejemplo esperado:
 
