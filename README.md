@@ -112,13 +112,16 @@ Tu navegador envía una petición HTTP GET al servidor que está corriendo en tu
 
 ### 6. Problemas reales (debugging)
 
-Responder:
+**¿Qué significan estos errores?**
 
-- ¿Qué significa:
-    - “Port already in use”?
-    - “Connection refused”?
-    - “Timeout”?
-- ¿Qué revisarías como developer?
+- **”Port already in use”** → Otro proceso ya está escuchando en ese puerto. Tu nueva aplicación no puede ocuparlo al mismo tiempo.
+- **”Connection refused”** → El servidor al que intentas conectarte no está corriendo o no está escuchando en ese puerto/IP.
+- **”Timeout”** → La petición tardó demasiado sin recibir respuesta: puede ser un servidor caído, una red lenta o un firewall bloqueando el tráfico.
+
+**¿Qué revisarías como developer?**
+- `Port already in use`: ejecutar `lsof -i :3000` (o el puerto en cuestión) para ver qué proceso lo ocupa y matarlo si es necesario.
+- `Connection refused`: verificar que el servidor esté corriendo, que la URL y el puerto sean correctos, y que no haya un firewall bloqueando.
+- `Timeout`: comprobar conectividad de red, que el servidor no esté sobrecargado y que la ruta/endpoint exista.
 
 ---
 
