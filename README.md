@@ -4,10 +4,10 @@ Completar tabla:
 
 | Concepto | Definición simple | Nivel técnico breve | Ejemplo real |
 | --- | --- | --- | --- |
-| TCP |  |  |  |
-| UDP |  |  |  |
-| Puerto |  |  |  |
-| HTTP |  |  |  |
+| TCP | Protocolo de comunicación que garantiza que los datos lleguen completos y en orden | Establece conexión previa (handshake), controla errores y reenvía paquetes perdidos | Cargar una página web, enviar un formulario |
+| UDP | Protocolo de comunicación que envía datos sin verificar si llegaron correctamente | No establece conexión, no hay confirmación de entrega, más liviano y veloz | Videollamadas, streaming, juegos en línea |
+| Puerto | Número que identifica a qué aplicación dentro de un servidor va dirigida la comunicación | Valor de 0 a 65535, permite que varios servicios corran en una misma IP | Puerto 3000 para tu app React, 5432 para PostgreSQL |
+| HTTP | Protocolo que define cómo se comunican navegadores y servidores en la web | Funciona sobre TCP, usa verbos (GET, POST…) y códigos de estado (200, 404…) | Tu navegador pide una página y el servidor la devuelve |
 
 👉 Reglas:
 
